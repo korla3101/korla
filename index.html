@@ -198,7 +198,7 @@ sites.forEach(s=>{
   img.alt='Mã QR thông tin '+s.name;
   img.loading='eager';
   img.referrerPolicy='no-referrer';
-  img.src='https://api.qrserver.com/v1/create-qr-code/?size=190x190&format=png&margin=8&data='+encodeURIComponent(qrPayload(s));
+  img.src='daotan.png'+encodeURIComponent(qrPayload(s));
   img.onerror=()=>{
    node.innerHTML='<span class="qr-fallback">Không tải được mã QR. Vui lòng kiểm tra kết nối Internet rồi đóng và mở lại ghim.</span>';
   };
